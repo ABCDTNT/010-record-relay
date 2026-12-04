@@ -1,0 +1,12 @@
+{
+  "listen_host": "127.0.0.1",
+  "listen_ports": [573, 4399],
+  "movie_base": "http://127.0.0.1:4399/",
+  "record_api": "",
+  "upstream": "SERVER_HOST",
+  "video_dir": "Videos",
+  "keep_upstream_raw": true,
+  "force_local_services": true,
+  "force_region_jp": true,
+  "local_only_movie": true
+}

@@ -1,0 +1,9 @@
+# runtime output
+Videos/*.mp4
+Videos/*.part
+upstream-raw/*
+relay.log
+
+# OS junk
+Thumbs.db
+desktop.ini
